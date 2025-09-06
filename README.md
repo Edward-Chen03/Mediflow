@@ -1,8 +1,6 @@
 <h1 align="center"> Mediflow </h1> <br>
 <p align="center">
-  <a href="https://mediflow-hsr8.onrender.com">
-    <img alt="Mediflow" title="Mediflow" src="https://i.imgur.com/wm6fMJO.png" width="450">
-  </a>
+  https://mediflow-hsr8.onrender.com 
 </p>
 
 ## Introduction
