@@ -38,4 +38,8 @@ If you would like to deploy locally, please download and run npm install in both
 
 - Cron Jobs: Used Nodecron to automate background tasks like reminders or system checks.
 
+- JWT Integration: Utilizes JWT Authentication to ensure role access and user security.
+
+- Socket.IO: Integrated Socket.IO for cross client communication between users.
+
 - UI/UX with Material UI: Improved frontend design skills by creating clean, responsive interfaces using Material UI.
