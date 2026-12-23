@@ -7,7 +7,7 @@
 
 Mediflow is a flexible web app built to sustain a medical environment. It facilitates the management of key processes such as medical procedures, inventory control, and workspace organization. This includes handling pre-operative and post-operative workflows, room scheduling, equipment status tracking, employee scheduling, and individual task management.
 
-Click the image above to interact with the website. 
+Click the image above to interact with the website. (NOTE: This project is no longer maintained and may or may not work correctly)
 
 ## Features/Specifications
 
